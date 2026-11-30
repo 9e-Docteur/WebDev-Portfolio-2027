@@ -13,10 +13,14 @@ $onHome = $activeNav === 'accueil';
 <header class="site-header" data-site-header>
     <nav aria-label="Navigation principale">
         <a class="title" href="<?= $onHome ? '#accueil' : e(base_url()) ?>">
-            <span class="title-name">Loris Populaire</span>
-            <span class="title-job">Web Developer</span>
+            <img src="../assets/icons/icon-512.png" alt="Logo">
         </a>
-        <ul class="dark-bg">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" aria-label="Ouvrir le menu" data-nav-toggle>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <ul class="dark-bg" id="site-nav-links">
             <?php foreach ($navLinks as $anchor => $link): ?>
                 <li<?= $anchor === $activeNav ? ' class="active"' : '' ?>>
                     <a href="<?= $onHome ? '#' . $anchor : e(base_url()) . '#' . $anchor ?>" aria-label="<?= e($link['label']) ?>"<?= $anchor === $activeNav ? ' aria-current="true"' : '' ?>><i class="bi <?= $link['icon'] ?>" aria-hidden="true"></i><?= e($link['label']) ?></a>

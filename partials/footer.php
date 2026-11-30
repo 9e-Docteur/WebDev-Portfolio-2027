@@ -12,7 +12,6 @@ $footerSocials = social_links();
                     <span class="title-job">Web Developer</span>
                 </span>
             </a>
-            <p>Étudiant en BES Web Developer à l'EPSE, basé à Enghien.</p>
         </div>
 
         <nav class="footer-col" aria-label="Plan du site">
